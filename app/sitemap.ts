@@ -1,67 +1,99 @@
 import type { MetadataRoute } from "next";
+import fs from "node:fs";
+import path from "node:path";
 import { getAllPosts } from "@/lib/blog";
 import { getAllImmigrationSlugs } from "@/lib/immigration";
 import { getAllProbateSlugs } from "@/lib/probateData";
 import { getAllGuardianshipSlugs } from "@/lib/guardianshipData";
 import { SITE_URL } from "@/lib/seo";
 
-
 type Entry = MetadataRoute.Sitemap[number];
 
 const page = (
-  path: string,
+  route: string,
   priority: number,
   changeFrequency: Entry["changeFrequency"] = "monthly",
   lastModified?: string
 ): Entry => ({
-  url: `${SITE_URL}${path}`,
+  url: `${SITE_URL}${route}`,
   ...(lastModified && { lastModified }),
   changeFrequency,
   priority,
 });
 
 /**
- * Pages that exist only once. Left out on purpose:
- * /attorney and /about/our-attorney (redirect), /privacy-policy, /sitemap,
- * /terms-of-use and /estate-planning-services/funding-revocable-trust
- * (copies of other pages).
+ * Pages that exist in the app tree but are left out of the sitemap on
+ * purpose (redirects, duplicates of other pages, hidden utility pages).
  */
-const STATIC_PAGES: Entry[] = [
-  page("", 1.0, "weekly"),
+const EXCLUDED_PATHS = new Set([
+  "/attorney", // redirect to /attorney/waisman-cynthia-i
+  "/about/our-attorney", // redirect copy
+  "/privacy-policy", // copy of /privacy
+  "/sitemap", // redirect to /site-map
+  "/review", // hidden review page
+  "/review-us", // hidden review page
+  "/terms-of-use", // copy of other pages
+  "/estate-planning-services/funding-revocable-trust", // copy of funding-administration page
+]);
 
-  page("/about", 0.8),
-  page("/about/our-team", 0.6),
-  page("/attorney/waisman-cynthia-i", 0.8),
-  page("/contact", 0.8),
+/** Section hub pages — slightly higher priority than child pages. */
+const HUB_PATHS = new Set([
+  "/immigration-law-overview",
+  "/estate-planning-services",
+  "/probate-administration",
+  "/guardianship-services",
+  "/estate-planning-attorney-tampa",
+  "/probate-lawyer-tampa",
+  "/wills-and-trusts-lawyer-tampa",
+]);
 
-  page("/immigration-law-overview", 0.9),
+/**
+ * Walks the app directory and collects a site-root-relative path for every
+ * page.tsx. Route groups are stripped, so new pages — including ones inside
+ * (group) folders — are picked up automatically without editing this file.
+ */
+function collectAppRoutes(dir: string, base = ""): string[] {
+  const routes: string[] = [];
 
-  page("/estate-planning-services", 0.9),
-  page("/estate-planning-services/wills", 0.8),
-  page("/estate-planning-services/trusts", 0.8),
-  page("/estate-planning-services/living-wills", 0.8),
-  page("/estate-planning-services/powers-of-attorney", 0.8),
-  page("/estate-planning-services/succession-planning", 0.8),
-  page("/estate-planning-services/estate-plan-review", 0.8),
-  page("/estate-planning-services/funding-administration-your-revocable-trust", 0.8),
-  page("/estate-planning-services/estate-planning-faq", 0.7),
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const segments = [...(base ? [base] : []), entry.name];
+    const fullPath = path.join(dir, entry.name);
 
-  page("/probate-administration", 0.9),
-  page("/probate-administration/ancillary-probate", 0.8),
-  page("/probate-administration/summary-administration", 0.8),
-  page("/probate-administration/will-contests", 0.8),
-  page("/probate-lawyer-tampa", 0.9),
+    if (entry.isDirectory()) {
+      if (entry.name.startsWith("(") && entry.name.endsWith(")")) {
+        // Route groups don't contribute to the URL.
+        routes.push(...collectAppRoutes(fullPath, base));
+      } else if (!entry.name.includes("[")) {
+        // Dynamic segments are handled by their data sources instead.
+        routes.push(...collectAppRoutes(fullPath, segments.join("/")));
+      }
+    } else if (entry.isFile() && entry.name === "page.tsx") {
+      routes.push(base === "" ? "" : `/${base}`);
+    }
+  }
 
-  page("/guardianship-services", 0.9),
+  return routes;
+}
 
-  page("/blog", 0.8, "weekly"),
-
-  page("/site-map", 0.3, "yearly"),
-  page("/privacy", 0.2, "yearly"),
-  page("/disclaimer", 0.2, "yearly"),
-];
+/**
+ * Priority / change-frequency for a statically discovered page.
+ */
+function staticEntry(route: string): Entry {
+  if (route === "") return page("", 1.0, "weekly");
+  if (route === "/blog") return page(route, 0.8, "weekly");
+  if (HUB_PATHS.has(route)) return page(route, 0.9);
+  if (route === "/site-map") return page(route, 0.3, "yearly");
+  if (route === "/privacy" || route === "/disclaimer")
+    return page(route, 0.2, "yearly");
+  return page(route, 0.8);
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const appDir = path.join(process.cwd(), "app");
+  const staticRoutes = collectAppRoutes(appDir).filter(
+    (route) => !EXCLUDED_PATHS.has(route)
+  );
+
   const immigration = getAllImmigrationSlugs().map((slug) =>
     page(`/immigration-law-overview/${slug}`, 0.8)
   );
@@ -76,5 +108,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page(`/blog/${post.slug}`, 0.6, "yearly", (post.modified || post.isoDate).slice(0, 10))
   );
 
-  return [...STATIC_PAGES, ...immigration, ...probate, ...guardianship, ...blog];
+  return [
+    ...staticRoutes.map(staticEntry),
+    ...immigration,
+    ...probate,
+    ...guardianship,
+    ...blog,
+  ];
 }
