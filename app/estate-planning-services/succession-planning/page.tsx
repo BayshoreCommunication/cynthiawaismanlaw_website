@@ -9,10 +9,11 @@ import TestimonialsSection from "@/components/home/testimonials/TestimonialsSect
 import ContactFirmSection from "@/components/home/contact/ContactFirmSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Business Succession Planning",
+  title: "Business Succession Planning Florida | Family Plans",
   description:
-    "Protect your Florida company and family legacy. Strategic business succession planning, buy-sell agreements, leadership transitions, and estate tax solutions in Tampa & Clearwater.",
+    "Illness or death can leave a business without a clear successor. Plan ownership, leadership and buy-sell terms with Tampa counsel. Call (813) 279-6180.",
   path: "/estate-planning-services/succession-planning",
+  absoluteTitle: true,
 });
 
 export default function SuccessionPlanningPage() {

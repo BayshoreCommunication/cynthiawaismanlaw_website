@@ -9,10 +9,11 @@ import TestimonialsSection from "@/components/home/testimonials/TestimonialsSect
 import ContactFirmSection from "@/components/home/contact/ContactFirmSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Review & Update Existing Estate Plans",
+  title: "Estate Plan Review Tampa | Update Wills & Trusts",
   description:
-    "Is your will or trust up to date? Comprehensive estate plan audits, out-of-state document updates, and codicil amendments in Tampa & Clearwater, Florida.",
+    "An outdated will, trust or power of attorney can cause estate problems. Review and update your Florida plan in Tampa. Call (813) 279-6180.",
   path: "/estate-planning-services/estate-plan-review",
+  absoluteTitle: true,
 });
 
 export default function EstatePlanReviewPage() {
