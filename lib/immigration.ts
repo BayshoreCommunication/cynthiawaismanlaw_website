@@ -7,6 +7,8 @@ export interface ImmigrationPage {
   title: string;
   content: string;
   excerpt: string;
+  metaTitle?: string;
+  metaDescription?: string;
   date?: string;
   modified?: string;
 }
@@ -56,6 +58,8 @@ export async function getImmigrationPage(
     excerpt: decodeHtmlEntities(
       (page.excerpt || "").replace(/<[^>]+>/g, " ").trim()
     ),
+    metaTitle: (page as any).metaTitle ? decodeHtmlEntities((page as any).metaTitle) : undefined,
+    metaDescription: (page as any).metaDescription ? decodeHtmlEntities((page as any).metaDescription) : undefined,
     date: page.date,
     modified: page.modified,
   };

@@ -6,6 +6,10 @@ import Link from "next/link";
 import Breadcrumb from "@/components/shared/Breadcrumb";
 import PracticeAreasSidebar from "@/components/shared/PracticeAreasSidebar";
 import { getAllImmigrationSlugs, getImmigrationPage } from "@/lib/immigration";
+import ProfessionalAssociations from "@/components/home/professionalAssociations/ProfessionalAssociations";
+import CallToSection from "@/components/home/callToSection/CallToSection";
+import TestimonialsSection from "@/components/home/testimonials/TestimonialsSection";
+import ContactFirmSection from "@/components/home/contact/ContactFirmSection";
 
 interface ImmigrationSubPageProps {
   params: Promise<{
@@ -33,11 +37,13 @@ export async function generateMetadata({
   }
 
   return pageMetadata({
-    title: page.title,
+    title: page.metaTitle || page.title,
     description:
+      page.metaDescription ||
       page.excerpt ||
       `Learn more about ${page.title} from experienced Tampa immigration attorney Cynthia I. Waisman.`,
     path: `/immigration-law-overview/${slug}`,
+    absoluteTitle: !!page.metaTitle,
   });
 }
 
@@ -152,6 +158,12 @@ export default async function ImmigrationSubPage({
           </div>
         </div>
       </section>
+
+      {/* 3. Global Sections */}
+      <ProfessionalAssociations />
+      <CallToSection />
+      <TestimonialsSection />
+      <ContactFirmSection />
     </main>
   );
 }
