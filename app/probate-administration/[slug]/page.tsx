@@ -40,6 +40,7 @@ export async function generateMetadata({
     title: page.metaTitle,
     description: page.description,
     path: `/probate-administration/${slug}`,
+    absoluteTitle: page.absoluteTitle ?? false,
   });
 }
 
@@ -61,7 +62,7 @@ export default async function ProbateSubPage({ params }: ProbateSubPageProps) {
             label: "Probate Administration",
             href: "/probate-administration",
           },
-          { label: page.title },
+          { label: page.breadcrumbLabel || page.title },
         ]}
         badge={page.badge}
         title="Building Your Brighter Tomorrow With Proven Immigration And Estate Planning Strategies"
@@ -86,48 +87,50 @@ export default async function ProbateSubPage({ params }: ProbateSubPageProps) {
               />
 
               {/* Bottom Consultation Callout Box */}
-              <div className="mt-12 p-6 sm:p-8 bg-[#FAF7F2] border border-amber-200/90 rounded-none shadow-2xs" data-animate="fade-up" data-delay="200">
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="w-5 h-[2px] bg-[#ECAB3C]" data-animate="line-expand" style={{ "--line-width": "1.25rem" } as React.CSSProperties} />
-                  <span className="text-xs font-bold tracking-widest text-[#091D46] uppercase font-sans">
-                    NAVIGATE PROBATE WITH CONFIDENCE
-                  </span>
+              {!page.hideDefaultCallout && (
+                <div className="mt-12 p-6 sm:p-8 bg-[#FAF7F2] border border-amber-200/90 rounded-none shadow-2xs" data-animate="fade-up" data-delay="200">
+                  <div className="flex items-center gap-2 mb-3">
+                    <span className="w-5 h-[2px] bg-[#ECAB3C]" data-animate="line-expand" style={{ "--line-width": "1.25rem" } as React.CSSProperties} />
+                    <span className="text-xs font-bold tracking-widest text-[#091D46] uppercase font-sans">
+                      NAVIGATE PROBATE WITH CONFIDENCE
+                    </span>
+                  </div>
+
+                  <h3 className="font-serif text-[20px] sm:text-[24px] text-[#091D46] font-normal leading-snug mb-3">
+                    Speak with an Experienced Florida Probate Attorney
+                  </h3>
+
+                  <p className="text-sm sm:text-[15px] text-[#4a5568] leading-relaxed mb-6 font-sans">
+                    Probate in Florida is rule-driven and time-critical. Attorney Cynthia I.
+                    Waisman provides attentive, compassionate legal counsel to resolve estate
+                    matters efficiently and protect your interests.
+                  </p>
+
+                  <div className="flex flex-wrap items-center gap-4 pt-1 font-sans">
+                    <Link
+                      href="/contact"
+                      className="inline-flex items-center gap-2 bg-[#091D46] text-[#ECAB3C] hover:bg-[#021327] px-6 py-3 rounded-full text-xs sm:text-[13px] font-semibold tracking-wide uppercase transition-colors shadow-xs"
+                    >
+                      <span>Schedule A Consultation</span>
+                      <span>→</span>
+                    </Link>
+
+                    <a
+                      href="tel:+18132796180"
+                      className="inline-flex items-center gap-2 text-xs sm:text-[13px] font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
+                    >
+                      <span>📞 +1 (813) 279-6180</span>
+                    </a>
+                  </div>
                 </div>
-
-                <h3 className="font-serif text-[20px] sm:text-[24px] text-[#091D46] font-normal leading-snug mb-3">
-                  Speak with an Experienced Florida Probate Attorney
-                </h3>
-
-                <p className="text-sm sm:text-[15px] text-[#4a5568] leading-relaxed mb-6 font-sans">
-                  Probate in Florida is rule-driven and time-critical. Attorney Cynthia I.
-                  Waisman provides attentive, compassionate legal counsel to resolve estate
-                  matters efficiently and protect your interests.
-                </p>
-
-                <div className="flex flex-wrap items-center gap-4 pt-1 font-sans">
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-2 bg-[#091D46] text-[#ECAB3C] hover:bg-[#021327] px-6 py-3 rounded-full text-xs sm:text-[13px] font-semibold tracking-wide uppercase transition-colors shadow-xs"
-                  >
-                    <span>Schedule A Consultation</span>
-                    <span>→</span>
-                  </Link>
-
-                  <a
-                    href="tel:+18132796180"
-                    className="inline-flex items-center gap-2 text-xs sm:text-[13px] font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
-                  >
-                    <span>📞 +1 (813) 279-6180</span>
-                  </a>
-                </div>
-              </div>
+              )}
             </article>
 
             {/* Right Column: Practice Areas Sidebar */}
             <div className="lg:col-span-4 self-start" data-animate="fade-left" data-delay="150">
               <PracticeAreasSidebar
                 currentCategory="probate"
-                currentSubItem={page.title}
+                currentSubItem={page.sidebarLabel || page.title}
               />
             </div>
           </div>
