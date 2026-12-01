@@ -127,10 +127,7 @@ export default function EstatePlanReviewContent() {
               <Link
                 href="/estate-planning-services/funding-administration-your-revocable-trust"
                 className="text-[#0056b3] font-medium hover:text-[#003d80] underline"
-              >
-                revocable living trust
-              </Link>
-              , durable power of attorney and healthcare directives. Titles to property, trust funding and beneficiary designations for life insurance policies and retirement accounts are also reviewed. Changes in a person&apos;s family, financial circumstances and personal desires are noted as well.
+              >revocable living trust</Link>, durable power of attorney and healthcare directives. Titles to property, trust funding and beneficiary designations for life insurance policies and retirement accounts are also reviewed. Changes in a person&apos;s family, financial circumstances and personal desires are noted as well.
             </p>
 
             <p className="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed mb-8">
@@ -146,40 +143,21 @@ export default function EstatePlanReviewContent() {
               Bring your current estate planning documents to your next appointment with Cynthia I. Waisman, P.A. so that they can be reviewed by a lawyer. Call the office with questions or to make arrangements to update your will, trust, designations of beneficiaries or other estate planning documents.
             </p>
 
-            {/* Bottom Callout Box */}
-            <div className="mt-10 p-6 sm:p-8 bg-[#FAF7F2] border border-amber-200/90 rounded-none shadow-2xs">
-              <div className="flex items-center gap-2 mb-3">
-                <span className="w-5 h-[2px] bg-[#ECAB3C]" />
-                <span className="text-xs font-bold tracking-widest text-[#091D46] uppercase font-sans">
-                  ENSURE PEACE OF MIND
-                </span>
-              </div>
+            <div className="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+              <button
+                type="button"
+                data-open-consultation
+                className="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer"
+              >
+                Request an Estate Plan Review
+              </button>
 
-              <h3 className="font-serif text-[20px] sm:text-[24px] text-[#091D46] font-normal leading-snug mb-3">
-                Schedule an Estate Plan Review in Tampa or Clearwater
-              </h3>
-
-              <p className="text-sm sm:text-[15px] text-[#4a5568] leading-relaxed mb-6 font-sans">
-                Bring your current estate planning documents to your next appointment with Cynthia I. Waisman, P.A. so that they can be reviewed by a lawyer. Call the office with questions or to make arrangements to update your will, trust, designations of beneficiaries or other estate planning documents.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1 font-sans">
-                <button
-                  type="button"
-                  data-open-consultation
-                  className="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer"
-                >
-                  <span>Request an Estate Plan Review</span>
-                  <span>→</span>
-                </button>
-
-                <a
-                  href="tel:+18132796180"
-                  className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
-                >
-                  <span>📞 Call: +1 (813) 279 6180</span>
-                </a>
-              </div>
+              <a
+                href="tel:+18132796180"
+                className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
+              >
+                Call: +1 (813) 279 6180
+              </a>
             </div>
           </article>
 
