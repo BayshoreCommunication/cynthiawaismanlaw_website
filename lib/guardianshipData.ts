@@ -74,13 +74,7 @@ export const guardianshipPages: GuardianshipPage[] = [
     breadcrumbLabel: "Guardianship for Minors (Children)",
     sidebarLabel: "Guardianship for Minors (Children)",
     absoluteTitle: true,
-    ctaBadge: "PROTECT YOUR CHILD'S FUTURE",
-    ctaTitle: "Guard Your Child's Finance & Wellbeing With Experienced Attorney",
-    ctaDescription:
-      "Attorney Cynthia I. Waisman offers guardianship and estate planning representation to Tampa families and the surrounding Florida communities. Contact our office to discuss establishing a minor guardianship.",
-    ctaButtonText: "Book a Consultation",
-    ctaPhoneText: "Call: +1 (813) 279-6180",
-    ctaPhoneNumber: "+18132796180",
+    hideDefaultCallout: true,
     content: `
       <p>In Florida, the legal parent of a minor child is usually the natural guardian, but the parent&apos;s control over the minor&apos;s property can be limited by law. If the child is the heir of a large estate, the minor receives a large life insurance settlement or a personal injury settlement, the parent must go to court to acquire guardianship of the minor&apos;s property.</p>
 
@@ -95,7 +89,7 @@ export const guardianshipPages: GuardianshipPage[] = [
             Property (Assets Exceeding $15,000) Guardianship
           </h3>
           <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed mb-3">
-            In addition, Florida Statute § 744.301(2) designates a natural guardian as a fiduciary and authorizes him or her to &ldquo;treat&rdquo; some property and funds belonging to a minor, up to a limit of $15,000.
+            In addition, Florida Statute § 744.301(2) designates a natural guardian as a fiduciary and authorizes him or her to &quot;treat&quot; some property and funds belonging to a minor, up to a limit of $15,000.
           </p>
           <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
             Such property may include an inheritance from a decedent estate or <a href="/estate-planning-services/trusts">trust</a>, life insurance death benefit or a settlement for damages in a personal injury case. Under § 744.387, the appointment of a legal guardian is necessary if a minor&apos;s net settlement exceeds $15,000.
@@ -150,6 +144,11 @@ export const guardianshipPages: GuardianshipPage[] = [
 
       <h2>Guard Your Child&apos;s Finance &amp; Wellbeing With Experienced Attorney</h2>
       <p><a href="/attorney/waisman-cynthia-i">Attorney Cynthia I. Waisman</a> offers guardianship and estate planning representation to Tampa families and the surrounding Florida communities. We welcome inquiries from those wishing to learn more about how we can assist and the guardianship process for establishing a minor guardianship for their children.</p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+        <button type="button" data-open-consultation class="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer">Book a Consultation</button>
+        <a href="tel:+18132796180" class="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2" style="text-decoration: none; color: #091D46;">Call: +1 (813) 279-6180</a>
+      </div>
     `,
   },
   {
