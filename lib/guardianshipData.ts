@@ -204,38 +204,52 @@ export const guardianshipPages: GuardianshipPage[] = [
   },
   {
     slug: "plenary-guardianship",
-    title: "Plenary Guardianship Services",
-    metaTitle: "Plenary Guardianship Attorney Florida | Cynthia I. Waisman, P.A.",
+    title: "Plenary Guardianship: A Legal Protection and Care for Adults With Total Incapacity",
+    metaTitle: "Plenary Guardianship Florida | Court Support",
     description:
-      "Comprehensive plenary guardianship representation for totally incapacitated individuals in Tampa, Clearwater, and throughout the Tampa Bay area.",
+      "When an adult cannot manage personal or financial affairs, seek plenary guardianship and meet court duties with Tampa counsel. Call (813) 279-6180.",
     badge: "PLENARY GUARDIANSHIP",
+    breadcrumbLabel: "Plenary Guardianship",
+    sidebarLabel: "Plenary Guardianship",
+    absoluteTitle: true,
+    hideDefaultCallout: true,
     content: `
-      <h2>Full Legal Protection for Totally Incapacitated Individuals</h2>
-      <p>When an individual lacks the mental capacity to make any self-care or financial decisions, a Florida court may establish a <strong>Plenary Guardianship</strong>. A plenary guardianship is the most comprehensive form of guardianship recognized under Florida law, transferring all delegable personal and property rights to an appointed guardian.</p>
+      <p>Florida law allows the appointment of a complete or plenary, guardian when an adult can no longer take responsibility for his or her personal needs or financial well-being. Plenary guardianship is the broadest form of adult guardianship in Florida. It gives an appointed guardian legal authority over the individual&apos;s personal affairs, property or both, based on the court&apos;s findings and orders.</p>
 
-      <h2>When Is Plenary Guardianship Required?</h2>
-      <p>A plenary guardian is appointed only when an Examining Committee and the probate judge determine that an individual is totally incapacitated and incapable of exercising any legal rights without severe risk of harm or exploitation. Examples include:</p>
+      <h2>When Is a Plenary Guardianship Required in Florida?</h2>
+      <p>Plenary guardianships are appropriate if a court finds that someone does not have the ability to take care of themselves or their property. The court will consider evidence provided by the examining committee and make a determination at the incapacity hearing.</p>
+      <p>A plenary guardianship may be necessary if the individual is afflicted with:</p>
       <ul>
-        <li>Advanced Alzheimer’s disease or profound dementia where the person can no longer recognize family, communicate, or comprehend surroundings.</li>
-        <li>Severe, catastrophic brain trauma, coma, or persistent vegetative state resulting from an accident or medical event.</li>
-        <li>Severe intellectual or developmental disabilities where the adult cannot manage personal safety or basic survival tasks.</li>
+        <li>Advanced stages of Alzheimer&apos;s disease or dementia that impair the person&apos;s ability to make and carry out decisions, provide for their basic needs and recognize loved ones.</li>
+        <li>Coma, severe brain trauma or long-term unconsciousness resulting from an accident or other crisis.</li>
+        <li>Significant cognitive disabilities that prevent the adult from meeting their basic needs and handling their money and property.</li>
+      </ul>
+      <p>Although medical diagnoses are taken into consideration in some situations, a person cannot be deemed mentally incompetent based on this information alone.</p>
+
+      <h2>Legal Authority Granted to a Plenary Guardian</h2>
+      <p>A plenary guardian may exercise all delegable legal rights and powers assigned by the court, including authority over the ward&apos;s person and property:</p>
+      <ul>
+        <li>Determining residential arrangements, including in-home care, assisted living or nursing home placement.</li>
+        <li>Making authorized medical care decisions, including consent to certain treatments, medications and procedures.</li>
+        <li>Managing bank accounts, investments, pensions, income and <a href="/estate-planning-services">real estate</a>.</li>
+        <li>Handling legal claims and court proceedings within the guardian&apos;s legal authority.</li>
+        <li>Managing the ward&apos;s financial obligations, property expenses and authorized public benefit funds.</li>
       </ul>
 
-      <h2>Rights Transferred to a Plenary Guardian</h2>
-      <p>In a plenary guardianship, the guardian assumes responsibility for both the <strong>person</strong> and the <strong>property</strong> of the ward, including:</p>
-      <ul>
-        <li>Deciding where the ward lives (e.g., home care, assisted living, or skilled nursing facility).</li>
-        <li>Consenting to surgical procedures, medications, and therapeutic treatments.</li>
-        <li>Managing all bank accounts, investments, pensions, and real estate assets.</li>
-        <li>Defending or initiating lawsuits on the ward's behalf.</li>
-        <li>Applying for Medicaid, Social Security Disability, and other public benefits.</li>
-      </ul>
+      <h2>Guardian Responsibilities and Annual Court Filings</h2>
+      <p>A guardian has legal duties towards the ward under Florida law and is considered a fiduciary. A guardian must exercise good faith, follow court orders and do what is in the best interests of the ward.</p>
+      <p>Guardians must complete training requirements and file annual reports in probate court. For example, the guardian of a person must file an <a href="/guardianship-services/guardianship-plan-reviews">annual guardianship plan</a> and the guardian of property must submit an annual financial accounting and the guardian of property must obtain a bond unless the court excuses a bond or grants a reduction or exception.</p>
 
-      <h2>Stringent Fiduciary Duties &amp; Annual Reporting</h2>
-      <p>Because plenary guardianship carries immense authority, Florida law imposes rigorous fiduciary obligations. Guardians must post bond, complete court-mandated educational courses, and submit verified annual guardianship plans and financial accountings to the court.</p>
+      <h2>Legal Representation for Florida Guardianship Cases</h2>
+      <p>At Cynthia I. Waisman, P.A., we help families to obtain the legally sanctioned plenary guardianship of loved ones who have acute mental or physical impairment. Attorney <a href="/attorney/waisman-cynthia-i">Cynthia I. Waisman</a> helps clients navigate through the incapacity case, court requirements and responsibilities of guardianship with the dignity and rights of the individual.</p>
 
-      <h2>Skilled Counsel for Florida Families</h2>
-      <p>At Cynthia I. Waisman, P.A., we assist dedicated family members in seeking plenary guardianship with compassion, ensuring full compliance with court procedures and protecting your loved one’s dignity.</p>
+      <h2>Consult an Experienced Florida Guardianship Attorney</h2>
+      <p>Whether the issue is needing authority to protect an aging parent or help in completing annual guardianship reports and financial filings, Attorney Cynthia I. Waisman can be attentive to your legal needs in all over Tampa.</p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+        <button type="button" data-open-consultation class="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer">Schedule a Consultation</button>
+        <a href="tel:+18132796180" class="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2" style="text-decoration: none; color: #091D46;">Call: +1 (813) 279-6180</a>
+      </div>
     `,
   },
   {
