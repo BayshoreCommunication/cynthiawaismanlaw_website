@@ -293,33 +293,60 @@ export const guardianshipPages: GuardianshipPage[] = [
   },
   {
     slug: "guardianship-plan-reviews",
-    title: "Guardianship Plan Reviews & Annual Accountings",
-    metaTitle: "Annual Guardianship Plan Reviews Florida | Cynthia I. Waisman, P.A.",
+    title: "Guardianship Plan Reviews & Annual Accountings to Help Meet Court Reporting Requirements",
+    metaTitle: "Guardianship Annual Reports Florida | Court Filings",
     description:
-      "Annual guardianship plan reviews, verified accountings, and court compliance representation across Tampa, Clearwater, and Florida probate courts.",
+      "Missed filings can lead to court action. Get help preparing annual guardianship plans, property accountings and probate reports. Call (813) 279-6180.",
     badge: "PLAN REVIEWS & ACCOUNTINGS",
+    breadcrumbLabel: "Guardianship Plan Reviews & Accountings",
+    sidebarLabel: "Guardianship Plan Reviews & Accountings",
+    absoluteTitle: true,
+    hideDefaultCallout: true,
     content: `
-      <h2>Maintaining Court Compliance and Fiduciary Integrity</h2>
-      <p>Being appointed as a legal guardian in Florida is a profound honor and a serious ongoing legal responsibility. Under Chapter 744 of the Florida Statutes, a guardian's duty does not end once letters of guardianship are issued. Every guardian is legally required to submit comprehensive annual reports to the court to ensure the ward is receiving adequate care and that all assets are scrupulously managed.</p>
+      <p>Legal Guardian Requirements Florida&apos;s legal guardian requirements are a serious obligation, which is detailed in Chapter 744 of the Florida Statutes. While those Letters of Guardianship are in your hand, you still need to honor your reporting requirements and protect your ward&apos;s estate and personal interests. What you are expected to do could be filing a yearly guardianship plan, a yearly accounting or both.</p>
 
-      <h2>Mandatory Annual Guardianship Filings</h2>
-      <p>Florida probate courts require two separate annual submissions, which must be prepared and filed within strict statutory deadlines:</p>
+      <h2>Statutory Guardianship Reports Required in Florida</h2>
+      <p>The guardians of the person and guardians of the property are required by law to file separate annual reports with the Florida probate court. Each report must be filed in accordance with the court&apos;s prescribed deadlines and statutory requirements.</p>
+
+      <div class="space-y-6 my-6">
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5">
+          <h3 class="font-serif text-[18px] sm:text-[21px] font-semibold text-[#091D46] leading-snug mb-2">
+            Annual Guardianship Plan (Care of the Person)
+          </h3>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            Guardians of the person must inform the court of where the ward is living, the health of the individual, medical treatment, social services and other services planned for the coming year. If the individual is an adult ward, a report from a doctor or other competent medical personnel regarding the individual&apos;s condition and ability must also be included.
+          </p>
+        </div>
+
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5">
+          <h3 class="font-serif text-[18px] sm:text-[21px] font-semibold text-[#091D46] leading-snug mb-2">
+            Annual Accounting (Management of Property)
+          </h3>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            Guardians of property must file an accounting which states what property the guardian is managing and the income received, expenses paid, balances in bank accounts and receipts and disbursements for the year. The guardian is also to maintain receipts and proof of payment for the guardian&apos;s financial records.
+          </p>
+        </div>
+      </div>
+
+      <h2>What Happens if a Guardian Misses a Deadline?</h2>
+      <p>If a guardian does not meet a deadline or submit incomplete reports, a court may take action. Here are some possibilities, which will vary depending on the case:</p>
       <ul>
-        <li><strong>Annual Guardianship Plan (Care of the Person):</strong> A detailed medical and social report detailing the ward's physical and mental health, current residence, medical treatments received, social interactions, and a physician's certified evaluation of whether guardianship continues to be necessary.</li>
-        <li><strong>Annual Accounting (Management of the Property):</strong> A full, verified financial report detailing all income, dividends, real estate transactions, disbursements, bank balances, and asset values, accompanied by bank statements and receipts.</li>
+        <li>Court orders for the guardian to file the missing reports.</li>
+        <li>Additional clerk audits and reviews of the guardian&apos;s records.</li>
+        <li><a href="/guardianship-services/guardianship-advocacy">Contested guardianship hearings</a> and and penalty for failure to obey the judicial order.</li>
+        <li>Liability or removal from the position for corruption or abuse of fiduciary powers.</li>
       </ul>
 
-      <h2>Consequences of Non-Compliance</h2>
-      <p>Failing to submit timely and accurate annual plans or accountings can trigger harsh sanctions from the probate judge, including:</p>
-      <ul>
-        <li>Orders to show cause and mandatory contempt hearings.</li>
-        <li>Audits and financial penalties levied by court clerk guardianship monitors.</li>
-        <li>Surcharge judgments against the guardian personally.</li>
-        <li>Immediate suspension or permanent removal of the guardian.</li>
-      </ul>
+      <h2>Legal Assistance With Annual Guardianship Filings</h2>
+      <p><a href="/attorney/waisman-cynthia-i">Cynthia I. Waisman, P.A</a>. offers guidance to family and professional guardians in planning and preparing yearly guardianship planings and accountings. The practice meets with guardians to determine court reporting requirements, assemble financial records, establish filing deadlines, manage medical report deadlines and organize files for submission and review to the probate court.</p>
 
-      <h2>How Our Firm Simplifies Ongoing Compliance</h2>
-      <p>At Cynthia I. Waisman, P.A., we assist professional and family guardians in tracking deadlines, compiling financial ledgers, liaising with physicians, and drafting accurate annual plans that satisfy Florida clerk and judicial audits. We keep your guardianship in good standing so you can focus on caring for your loved one.</p>
+      <h2>Consult With a Florida Guardianship Attorney</h2>
+      <p>Whether you need legal authority to protect an <a href="/guardianship-services/adult-guardianship">aging parent</a> or assistance with annual guardianship reports and financial accountings, attorney Cynthia I. Waisman provides personal legal representation in Tampa, Wesley Chapel and Clearwater.</p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+        <button type="button" data-open-consultation class="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer">Schedule a Consultation</button>
+        <a href="tel:+18132796180" class="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2" style="text-decoration: none; color: #091D46;">+1 (813) 279-6180</a>
+      </div>
     `,
   },
 ];
