@@ -5,98 +5,203 @@ export interface GuardianshipPage {
   description: string;
   badge: string;
   content: string;
+  absoluteTitle?: boolean;
+  breadcrumbLabel?: string;
+  sidebarLabel?: string;
+  ctaBadge?: string;
+  ctaTitle?: string;
+  ctaDescription?: string;
+  ctaButtonText?: string;
+  ctaPhoneText?: string;
+  ctaPhoneNumber?: string;
 }
 
 export const guardianshipPages: GuardianshipPage[] = [
   {
     slug: "adult-guardianship",
-    title: "Guardianship for Adults & Elderly Loved Ones",
-    metaTitle: "Adult & Elderly Guardianship Lawyer | Cynthia I. Waisman, P.A.",
+    title: "Guardianship for Adults (Elderly) Not Capable of Managing Their Own Affairs",
+    metaTitle: "Adult Guardianship Tampa | Court Representation",
     description:
-      "Compassionate legal counsel for adult and elderly guardianship in Tampa & Clearwater. Protecting vulnerable seniors suffering from dementia, Alzheimer's, or incapacity.",
+      "When dementia or incapacity puts a parent at risk, get help with Florida adult guardianship petitions and court hearings. Call (813) 279-6180.",
     badge: "ADULT GUARDIANSHIP",
+    breadcrumbLabel: "Guardianship for Adults (Elderly)",
+    sidebarLabel: "Guardianship for Adults (Elderly)",
+    absoluteTitle: true,
+    ctaBadge: "PROTECT YOUR FAMILY TODAY",
+    ctaTitle: "Speak With a Florida Adult Guardianship Attorney",
+    ctaDescription:
+      "From establishing a guardianship for an elderly parent to fulfilling the year-end guardianship report, Attorney Cynthia I. Waisman provides legal guidance to families in the Tampa, Clearwater & Wesley Chapel area of Florida.",
+    ctaButtonText: "Schedule a Consultation",
+    ctaPhoneText: "Call: +1 (813) 279-6180",
+    ctaPhoneNumber: "+18132796180",
     content: `
-      <h2>Protecting Vulnerable Seniors and Incapacitated Adults in Florida</h2>
-      <p>Watching an aging parent or loved one lose the ability to care for themselves due to severe dementia, Alzheimer’s disease, a stroke, or a degenerative cognitive condition is deeply heartbreaking. When an individual can no longer safely make medical decisions, pay living expenses, or manage property—and has not previously executed valid powers of attorney or healthcare surrogate designations—a Florida adult guardianship becomes essential to protect them from exploitation, neglect, or physical harm.</p>
+      <p>Watching a parent or other family member reach a stage in life where dementia, Alzheimer&apos;s disease, a stroke or other injury prevents them from caring for themselves is often a very difficult thing to witness. You may find changes in the senior&apos;s decision making, how they are able to track their expenses or their inability to meet physical or healthcare needs.</p>
       
-      <h2>When Is an Adult Guardianship Necessary?</h2>
-      <p>Florida law recognizes that every adult has fundamental constitutional rights to make their own choices. A court will only appoint a legal guardian if it is established by clear and convincing evidence that the individual is mentally incapacitated and that no less restrictive alternatives (such as a revocable trust or durable power of attorney) exist.</p>
-      <p>Adult guardianship is commonly sought in situations involving:</p>
-      <ul>
-        <li><strong>Cognitive Decline:</strong> Severe memory loss, progressive dementia, or traumatic brain injury preventing self-care.</li>
-        <li><strong>Financial Vulnerability &amp; Exploitation:</strong> Susceptibility to predatory financial scams, undue influence, or reckless dissipation of lifetime savings.</li>
-        <li><strong>Medical Neglect:</strong> Refusal to take essential medications, wandering, or inability to consent to critical medical treatments.</li>
-        <li><strong>Contested Family Decision-Making:</strong> Sibling disagreements over where an elderly parent should reside or who should manage finances.</li>
-      </ul>
+      <p>If the adult no longer has the capacity to make safe choices and does not have a valid durable power of attorney or healthcare surrogate, you may need to seek adult guardianship in Florida. A court approved guardian can prevent the adult from physical, financial or other abuses.</p>
 
-      <h2>The Florida Adult Incapacity Determination Process</h2>
-      <p>Under Chapter 744 of the Florida Statutes, initiating an adult guardianship requires two simultaneous legal proceedings:</p>
-      <ol>
-        <li><strong>Petition to Determine Incapacity:</strong> The court appoints an independent <em>Examining Committee</em> composed of three medical professionals (typically including a physician, psychiatrist, and psychologist/gerontologist) who independently examine the individual and submit comprehensive reports.</li>
-        <li><strong>Independent Legal Counsel:</strong> The court appoints an independent attorney to represent the alleged incapacitated person to protect their due process rights.</li>
-        <li><strong>Adjudication Hearing:</strong> A judge reviews the committee's findings. If incapacity is established, the judge determines which specific legal rights are removed and appoints a qualified guardian.</li>
+      <h2>When Does An Adult Need a Florida Legal Guardian?</h2>
+      <p>Florida law guarantees the right of all adults to participate in personal and financial choices. A person can be appointed a guardian only if there is clear and convincing evidence of mental incapacity and if no less restrictive alternatives are available (such as a <a href="/estate-planning-services/funding-administration-your-revocable-trust">revocable trust</a> or durable <a href="/estate-planning-services/powers-of-attorney">power of attorney</a>).</p>
+      <p>Families commonly seek adult guardianship in situations that involve:</p>
+      <ol class="list-decimal pl-5 sm:pl-6 space-y-3 my-4">
+        <li><strong class="text-[#091D46]">Cognitive decline:</strong> Adult who are suffering from dementia, Alzheimer&apos;s, memory loss or traumatic brain injuries, which prevent them from taking care of themselves or life functions.</li>
+        <li><strong class="text-[#091D46]">Financial harm:</strong> An aged person can be susceptible to financial theft, undue influence or coercion from others. Others may have difficulty in preserving their cash, real <a href="/probate-administration/estate-settlement">estate settlement</a> and day-to-day expenditures.</li>
+        <li><strong class="text-[#091D46]">Continuous medical &amp; personal care:</strong> The adult who does not accept medication, who wanders or who cannot give consent for necessary medical treatment may be at risk of harm.</li>
+        <li><strong class="text-[#091D46]">Family disagreement:</strong> When there are arguments among siblings as to where the elder parent should live, how they should be taken care of or who should manage their finances, a guardian can be appointed by the court for the legal authority.</li>
       </ol>
 
-      <h2>Dedicated Representation in Tampa Bay</h2>
-      <p>Attorney Cynthia I. Waisman guides Florida families through every step of adult guardianship with warmth, dignity, and uncompromising legal proficiency. We help you obtain legal authority to care for your loved one while ensuring their comfort, safety, and best interests are prioritized.</p>
+      <h2>How Florida&apos;s Adult Guardianship System Works?</h2>
+      <p>The process for the legal proceeding of a guardianship of an adult is regulated by chapter 744 of the Florida Statutes. A hearing must meet a series of criteria when considering the incapacity of the individual.</p>
+      <ol class="list-decimal pl-5 sm:pl-6 space-y-3 my-4">
+        <li><strong class="text-[#091D46]">Incapacity petition:</strong> A family member or other interested person petitions the court. The court appoints an independent Examining Committee (usually three professionals) who examine the person. Each Committee member makes a report of his or her findings.</li>
+        <li><strong class="text-[#091D46]">Appointment of independent counsel:</strong> The Court appoints an attorney to represent the alleged incapacitated individual. The attorney is responsible for protecting the legal rights of the alleged incapacitated individual and ensuring that the court hears the person&apos;s point of view.</li>
+        <li><strong class="text-[#091D46]">Court hearing:</strong> The court considers the report(s) and other evidence and, if clear and convincing evidence is found that the individual is incapacitated, the court will declare what legal rights they are unable to exercise and appoint a suitable guardian.</li>
+      </ol>
+
+      <h2>Adult Guardianship Representation all over Tampa</h2>
+      <p><a href="/attorney/waisman-cynthia-i">Attorney Cynthia I. Waisman</a> offers caring, expert assistance to Florida families who are pursuing adult guardianships for loved ones. She can help clients understand what to expect during the court process and can help establish the legal authority to take on their loved one&apos;s needs (personal, medical and financial).</p>
+
+      <h2>Speak With a Florida Adult Guardianship Attorney</h2>
+      <p>From establishing a guardianship for an elderly parent to fulfilling the year-end guardianship report, Attorney Cynthia I. Waisman provides legal guidance to families in the Tampa, Clearwater &amp; Wesley Chapel area of Florida.</p>
     `,
   },
   {
     slug: "minor-guardianship",
-    title: "Guardianship for Minors & Children",
-    metaTitle: "Minor Guardianship Attorney | Cynthia I. Waisman, P.A.",
+    title: "Guardianship for Minors (Children) & Their Financial Benefits",
+    metaTitle: "Minor Guardianship Florida | Child Asset Protection",
     description:
-      "Florida minor guardianship representation for inheritances, personal injury settlements, and orphaned children in Tampa, Clearwater, and Hillsborough County.",
+      "A child's inheritance or settlement may need court oversight. Get help with minor guardianship, restricted accounts and reports. Call (813) 279-6180.",
     badge: "MINOR GUARDIANSHIP",
+    breadcrumbLabel: "Guardianship for Minors (Children)",
+    sidebarLabel: "Guardianship for Minors (Children)",
+    absoluteTitle: true,
+    ctaBadge: "PROTECT YOUR CHILD'S FUTURE",
+    ctaTitle: "Guard Your Child's Finance & Wellbeing With Experienced Attorney",
+    ctaDescription:
+      "Attorney Cynthia I. Waisman offers guardianship and estate planning representation to Tampa families and the surrounding Florida communities. Contact our office to discuss establishing a minor guardianship.",
+    ctaButtonText: "Book a Consultation",
+    ctaPhoneText: "Call: +1 (813) 279-6180",
+    ctaPhoneNumber: "+18132796180",
     content: `
-      <h2>Legal Protection for Minor Children and Their Property</h2>
-      <p>In Florida, parents are the natural guardians of their minor children’s persons. However, natural parents do not automatically have the legal authority to manage substantial financial property, inheritances, or legal settlements belonging to their child. When a minor acquires significant assets or when parents are tragically deceased or unable to provide care, Florida law requires the establishment of a formal guardianship of the minor.</p>
+      <p>In Florida, the legal parent of a minor child is usually the natural guardian, but the parent&apos;s control over the minor&apos;s property can be limited by law. If the child is the heir of a large estate, the minor receives a large life insurance settlement or a personal injury settlement, the parent must go to court to acquire guardianship of the minor&apos;s property.</p>
 
-      <h2>Key Circumstances Requiring a Minor Guardianship</h2>
-      <p>Florida law mandates the appointment of a legal guardian of the property or person for a child in two primary scenarios:</p>
-      <ul>
-        <li><strong>Guardianship of the Property (Assets Exceeding $15,000):</strong> Under Florida Statute § 744.387, if a minor receives an inheritance, life insurance payout, wrongful death recovery, or personal injury settlement exceeding $15,000 net, the court must appoint a legal guardian of the minor's property to manage and preserve those funds until the child reaches age 18.</li>
-        <li><strong>Guardianship of the Person (Loss or Incapacity of Parents):</strong> If both parents pass away or are declared incapacitated, unfit, or incarcerated, a guardian of the minor's person must be appointed by the court to provide a safe home, oversee education, and make daily healthcare decisions.</li>
-      </ul>
+      <p>The courts may also appoint a legal guardian of a minor&apos;s person if the minor&apos;s parents have died or are incapacitated. Florida minor guardianship laws offer a system for providing parents with a legal framework for protecting the personal needs and property of their children.</p>
 
-      <h2>Court Oversight of Children's Funds</h2>
-      <p>Florida probate courts maintain strict oversight over a minor's funds to ensure the money is preserved for the child's adult future:</p>
-      <ul>
-        <li>Funds are typically placed into court-restricted depository accounts that require a formal court order before any withdrawal can occur.</li>
-        <li>The guardian must file an initial verified inventory of all minor property within 60 days.</li>
-        <li>The guardian must submit annual accounting reports detailing every penny earned and spent on the child's behalf.</li>
-      </ul>
+      <h2>Reasons a Minor May Require a Florida Guardian</h2>
+      <p>Chapter 744, Florida Statutes, provided that the court can appoint a guardian for the person, property or both. Under the Statutes, there are two common types of minor guardianships:</p>
 
-      <h2>How Cynthia I. Waisman, P.A. Assists Families</h2>
-      <p>Whether you are a parent seeking approval for a child's injury settlement, a grandparent caring for orphaned grandchildren, or a designated testamentary guardian under a will, attorney Cynthia I. Waisman provides steady guidance to secure court appointment and navigate compliance smoothly.</p>
+      <div class="space-y-6 my-6">
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5">
+          <h3 class="font-serif text-[18px] sm:text-[21px] font-semibold text-[#091D46] leading-snug mb-2">
+            Property (Assets Exceeding $15,000) Guardianship
+          </h3>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed mb-3">
+            In addition, Florida Statute § 744.301(2) designates a natural guardian as a fiduciary and authorizes him or her to &ldquo;treat&rdquo; some property and funds belonging to a minor, up to a limit of $15,000.
+          </p>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            Such property may include an inheritance from a decedent estate or <a href="/estate-planning-services/trusts">trust</a>, life insurance death benefit or a settlement for damages in a personal injury case. Under § 744.387, the appointment of a legal guardian is necessary if a minor&apos;s net settlement exceeds $15,000.
+          </p>
+        </div>
+
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5">
+          <h3 class="font-serif text-[18px] sm:text-[21px] font-semibold text-[#091D46] leading-snug mb-2">
+            Guardianship of the Person (When Parents Cannot Serve)
+          </h3>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            If parents are both deceased or the last surviving parent is unable to care for a child, he or she may require a court- appointed guardian. A relative or other concerned individual may file a petition with the probate court seeking guardianship over the minor to determine ability of parent to supply living arrangements and education and make important health care decisions.
+          </p>
+        </div>
+      </div>
+
+      <h2>Managing a Minor&apos;s Financial Accounts Under Court Oversight</h2>
+      <p>Florida probate court and it exists to maintain a child&apos;s financial accounts and property. To become the guardian of the property, the individual has to follow Florida guardianship reporting rules and get approval from the court for financial management activities.</p>
+
+      <div class="space-y-6 my-6">
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5">
+          <h3 class="font-serif text-[18px] sm:text-[21px] font-semibold text-[#091D46] leading-snug mb-2">
+            Court-Restricted Accounts
+          </h3>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            The court could order that the funds of the child be deposited into a restricted depository account by the guardian. A court order must be obtained by the guardian before making withdrawals.
+          </p>
+        </div>
+
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5">
+          <h3 class="font-serif text-[18px] sm:text-[21px] font-semibold text-[#091D46] leading-snug mb-2">
+            Preliminary Property List
+          </h3>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            Per Florida Statute § 744.362, the guardian must make the first report of appointment within 60 days after the date the court issued the letters of guardianship. For a guardian of the property, the report must contain an inventory or verified inventory of the assets of the child.
+          </p>
+        </div>
+
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5">
+          <h3 class="font-serif text-[18px] sm:text-[21px] font-semibold text-[#091D46] leading-snug mb-2">
+            Annual Financial Accounting
+          </h3>
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            The property guardian is required to file annual statements of account of income, expenses and the property left. Additionally, the person guardian is also required to file an annual guardianship plan.
+          </p>
+        </div>
+      </div>
+
+      <h2>How Cynthia I. Waisman, P.A. Assists Families With Minor Guardianship</h2>
+      <p>Seeking approval of a child&apos;s settlement for a personal injury case in court, preserving an inheritance for loved ones or seeking guardianship of grandchildren after the death of his or her parents, attorney Cynthia I. Waisman will assist you in navigating the guardianship process.</p>
+      <p>Families seek out the firm for help with estate planning as well, involving trusts, wills and <a href="/probate-administration/transfer-of-assets">asset transfers</a> to children under the age of 18. With a comprehensive estate plan, the parents can clearly communicate how the child should be taken care of in the event they&apos;re unable to do so themselves. Preneed guardians can also be named by a parent in a letter, per Florida Statute § 744.3046.</p>
+
+      <h2>Guard Your Child&apos;s Finance &amp; Wellbeing With Experienced Attorney</h2>
+      <p><a href="/attorney/waisman-cynthia-i">Attorney Cynthia I. Waisman</a> offers guardianship and estate planning representation to Tampa families and the surrounding Florida communities. We welcome inquiries from those wishing to learn more about how we can assist and the guardianship process for establishing a minor guardianship for their children.</p>
     `,
   },
   {
     slug: "limited-guardianship",
-    title: "Limited Guardianship Services",
-    metaTitle: "Florida Limited Guardianship Lawyer | Cynthia I. Waisman, P.A.",
+    title: "Limited Guardianship to Protect Your Loved Ones While Preserving Their Independence",
+    metaTitle: "Limited Guardianship Florida | Preserve Rights",
     description:
-      "Explore limited guardianship in Florida. Preserving maximum independence and legal rights for partially incapacitated individuals in Tampa & Clearwater.",
+      "A loved one may need help with some decisions but retain others. Get limited guardianship counsel in Tampa and Clearwater. Call (813) 279-6180.",
     badge: "LIMITED GUARDIANSHIP",
+    breadcrumbLabel: "Limited Guardianship",
+    sidebarLabel: "Limited Guardianship",
+    absoluteTitle: true,
+    ctaBadge: "PRESERVE RIGHTS & DIGNITY",
+    ctaTitle: "Contact a Florida Guardianship Attorney with Experience",
+    ctaDescription:
+      "If you believe you need legal authority to help an aging parent or need assistance with annual guardianship reports and filings, attorney Cynthia I. Waisman provides legal representation in Tampa, Clearwater and Wesley Chapel.",
+    ctaButtonText: "Schedule a Consultation",
+    ctaPhoneText: "Call: +1 (813) 279-6180",
+    ctaPhoneNumber: "+18132796180",
     content: `
-      <h2>Preserving Autonomy with the Least Restrictive Alternative</h2>
-      <p>Under Florida law, the guiding principle of guardianship is to utilize the <strong>least restrictive alternative</strong> that will adequately protect the individual. When an adult has some physical or cognitive impairments but retains the ability to handle certain personal or financial affairs, a Florida court will establish a <strong>Limited Guardianship</strong> rather than taking away all legal rights.</p>
+      <p>In Florida, the hierarchy of the least restrictive alternative which meets an individual&apos;s needs is a focus of guardianship law. Limited guardianships give guardians the authority to make certain decisions for an adult who cannot make some decisions, but leaves other decisions to be made by the adult. The court specifies each decision delegated to the guardian in its order, keeping decision-making authority in the hands of the adult.</p>
 
-      <h2>What Is a Limited Guardianship?</h2>
-      <p>Under Florida Statute § 744.102(9), a limited guardianship is one in which the court finds that the person is incapacitated to do <em>some</em>, but not all, of the tasks necessary to care for their person or property. The court will only delegate specific, enumerated rights to the guardian, while the ward retains every other constitutional right.</p>
+      <h2>What Is a Limited Guardianship in Florida?</h2>
+      <p>A limited guardian is only given those rights and powers specified in the court order under Florida Statutes § 744.102(9)(a). The court can appoint a limited guardian if it finds that the individual is incapacitated to the extent that the individual is unable to perform one or more tasks necessary for the management of personal care or property but is able to perform others or if the individual elects to petition for a limited guardian. A <a href="/guardianship-services/plenary-guardianship">plenary guardian</a> has all delegable legal rights and powers.</p>
 
-      <h2>Rights That May Be Delegated vs. Retained</h2>
-      <p>Florida courts distinguish between delegable and non-delegable rights:</p>
-      <ul>
-        <li><strong>Delegable Rights (May be transferred to guardian):</strong> The right to contract, sue and defend lawsuits, apply for government benefits, manage property and bank accounts, consent to medical and mental health treatment, and decide residential placement.</li>
-        <li><strong>Retained Rights (Often preserved for the ward):</strong> The right to vote, marry, hold a driver's license, travel, seek employment, and make personal lifestyle decisions to the extent feasible.</li>
-      </ul>
+      <h2>Rights a Guardian Can Give You &amp; Rights You Keep</h2>
+      <p>Florida Statute § 744.3215 divides the rights of a person who lacks capacity into two groups:</p>
+      
+      <div class="space-y-4 my-5">
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5 py-1">
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            <strong class="text-[#091D46]">(a) Rights the court may delegate to a guardian:</strong> Rights to contract, to sue, to apply for government benefits, to manage and control your estate and affairs, make residential decisions, make health care decisions and make social decisions; and
+          </p>
+        </div>
+        <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5 py-1">
+          <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
+            <strong class="text-[#091D46]">(b) Rights the court can remove but cannot delegate:</strong> Right to marry, to vote, to apply for government benefits yourself, to hold a driver&apos;s license, to travel, to work and if the court removes your right to contract you will need a court order to get married.
+          </p>
+        </div>
+      </div>
 
-      <h2>Why Limited Guardianship Is Preferred</h2>
-      <p>Limited guardianships promote dignity and self-esteem by allowing vulnerable adults to maintain meaningful control over their everyday lives while providing a critical safety net where assistance is truly needed. It is frequently applied for young adults with mild developmental disabilities turning 18 or seniors in early stages of memory impairment.</p>
+      <p>The person will also keep certain statutory rights including dignity, privacy, legal representation, access to the courts and visitation.</p>
 
-      <h2>Compassionate Legal Guidance</h2>
-      <p>Attorney Cynthia I. Waisman advocates for tailored guardianship structures that respect individual liberty and comply with Florida statutory safeguards. Contact our office in Tampa or Clearwater to discuss your options.</p>
+      <h2>Why Choose a Limited Guardianship?</h2>
+      <p>Limited guardianship is designed to ensure a person&apos;s personal well-being and estate, but not to control all aspects of a person&apos;s life. This form of guardianship can be a consideration for families when a young adult with a developmental disability turns age 18 or an elderly adult starts to lose memory.</p>
+      <p>Courts will determine what the person can do and what kinds of legal help will be needed. Some persons with developmental disabilities also are eligible for <a href="/guardianship-services/guardianship-advocacy">guardian advocacy</a> in Florida.</p>
+
+      <h2>Legal Guidance for Florida Guardianship</h2>
+      <p><a href="/attorney/waisman-cynthia-i">Attorney Cynthia I. Waisman</a> can help families in Tampa and Clearwater arrange guardianship services for loved ones. She will discuss the needs of your loved one, the different types of guardianship and how to establish the correct guardianship in the Florida court system. Call our office today to learn about your family&apos;s options for guardianship.</p>
+
+      <h2>Contact a Florida Guardianship Attorney with Experience</h2>
+      <p>If you believe you need legal authority to do something to help an aging parent or you need assistance with annual guardianship reports and filings, attorney Cynthia I. Waisman provides legal representation in Tampa, Clearwater and Wesley Chapel.</p>
     `,
   },
   {
