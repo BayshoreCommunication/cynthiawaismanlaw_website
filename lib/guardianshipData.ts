@@ -254,30 +254,41 @@ export const guardianshipPages: GuardianshipPage[] = [
   },
   {
     slug: "guardianship-advocacy",
-    title: "Guardianship Advocacy & Contested Proceedings",
-    metaTitle: "Florida Guardianship Advocacy Lawyer | Cynthia I. Waisman, P.A.",
+    title: "Guardianship Advocacy & Contested Cases",
+    metaTitle: "Guardianship Disputes Tampa | Contested Cases",
     description:
-      "Strategic guardianship advocacy and litigation representation in Tampa Bay. Resolving family disputes, defending against improper incapacity petitions, and protecting ward rights.",
+      "Disputes over incapacity, guardian conduct or family appointments need legal review. Get guardianship counsel in Tampa Bay. Call (813) 279-6180.",
     badge: "GUARDIANSHIP ADVOCACY",
+    breadcrumbLabel: "Guardianship Advocacy",
+    sidebarLabel: "Guardianship Advocacy",
+    absoluteTitle: true,
+    hideDefaultCallout: true,
     content: `
-      <h2>Vigorous Legal Advocacy in Guardianship Matters</h2>
-      <p>While guardianship proceedings often begin with the best of intentions, they can quickly escalate into contentious family disputes or raise serious civil rights concerns. When siblings disagree on who should serve as guardian, when an elderly person opposes an incapacity petition, or when a serving guardian is suspected of mismanaging funds, seasoned <strong>Guardianship Advocacy</strong> is indispensable.</p>
+      <p>What if family members disagree about who should be appointed as guardian? What if a concerned family member challenges an incapacity petition? Concerns about abuse, exploitation or neglect in a guardianship such as questions about the guardianship&apos;s handling of an older adult&apos;s money or personal needs may give rise to contested cases. Expert guardianship advocacy can help protect against these threats.</p>
 
-      <h2>Areas of Guardianship Advocacy We Handle</h2>
-      <p>Attorney Cynthia I. Waisman provides strategic representation across all contentious and complex Florida guardianship matters:</p>
+      <h2>Guardianship Disputes We Handle</h2>
+      <p>Five types of guardianship disputes that Attorney Cynthia I. Waisman handles for clients across Florida.</p>
       <ul>
-        <li><strong>Contesting Improper Incapacity Petitions:</strong> Defending competent seniors against aggressive or unwarranted attempts by estranged relatives to strip them of their rights and control over their assets.</li>
-        <li><strong>Competing Guardian Petitions:</strong> Representing family members in disputes over who should be appointed as guardian, emphasizing fitness, qualifications, and the best interests of the ward.</li>
-        <li><strong>Breach of Fiduciary Duty &amp; Removal Proceedings:</strong> Taking prompt action against guardians who have engaged in self-dealing, commingling assets, excessive fees, or neglect.</li>
-        <li><strong>Restoration of Capacity:</strong> Filing formal petitions under Florida Statute § 744.464 to restore legal rights to a ward whose mental health or physical condition has significantly improved.</li>
-        <li><strong>Advocating for Less Restrictive Alternatives:</strong> Challenging guardianships when valid durable powers of attorney, healthcare surrogates, or living trusts are already in place and should control.</li>
+        <li>Contesting Incapacity: Adults who oppose an incapacity finding or face an unwarranted petition by a relative can fight to challenge a finding of incapacity based on medical or other evidence related to his or her personal and financial decision-making ability.</li>
+        <li>Guardianship Disputes among Relatives: Those facing competing guardianship petitions can present evidence regarding each proposed guardian&apos;s competence to serve, as well as the ward&apos;s best interests.</li>
+        <li>Guardian Removal for Breaches of Fiduciary Duty and Other Abuses: If a guardian inappropriately uses or mingles assets, bills excessive fees or demonstrates a lack of diligence in records-keeping, a court may evaluate his or her actions and consider an involuntary removal.</li>
+        <li>Restoration of Capacity: A suggestion of capacity, in accordance with Florida Statute § 744.464, can be filed to restore rights that have been stripped from a ward.</li>
+        <li>Less Restrictive Options to Guardianship: Durable <a href="/estate-planning-services/powers-of-attorney">power of attorney</a> documents, health care surrogate designations and <a href="/estate-planning-services/funding-administration-your-revocable-trust">revocable living trusts</a> can replace a guardianship if drafted correctly.</li>
       </ul>
 
-      <h2>A Balanced, Objective Approach to Family Conflict</h2>
-      <p>Guardianship litigation can drain emotional and financial resources. Attorney Cynthia I. Waisman approaches these sensitive matters with decisive litigation acumen combined with the mediation skills needed to protect family harmony and preserve the ward's estate.</p>
+      <h2>Practical Counsel for Family Disputes</h2>
+      <p>Guardianship litigation can be costly and can destroy family relationships. Cynthia I. Waisman approaches each case with patience and discretion. She thoroughly reviews court documents, financial matters, family issues and alternative solutions and then counsels clients as to whether filing a suit for litigation or choosing a more informal method such as mediation is appropriate.</p>
 
-      <h2>Consult With Cynthia I. Waisman, P.A.</h2>
-      <p>If you are facing a contested guardianship or need a dedicated advocate to protect a vulnerable loved one, contact our offices in Tampa or Clearwater today for experienced legal counsel.</p>
+      <h2>Talk To Cynthia I. Waisman, P.A.</h2>
+      <p>Those who face a disputed guardianship or have concerns about what their guardian is doing, can turn to <a href="/attorney/waisman-cynthia-i">Cynthia I. Waisman, P.A</a>., for legal assistance and experienced advice. The law firm serves clients from all over the Tampa Bay area including the city of Clearwater.</p>
+
+      <h2>Contact a Florida Guardianship Attorney</h2>
+      <p>Whether you need legal authority to help you look out for an aging parent or are in need of help preparing and submitting <a href="/guardianship-services/guardianship-plan-reviews">guardianship reports and accountings</a>, Cynthia Waisman offers the individual attention you deserve and expert guardianship legal help in Tampa and Clearwater.</p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+        <button type="button" data-open-consultation class="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer">Schedule an Appointment</button>
+        <a href="tel:+18132796180" class="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2" style="text-decoration: none; color: #091D46;">+1 (813) 279-6180</a>
+      </div>
     `,
   },
   {
