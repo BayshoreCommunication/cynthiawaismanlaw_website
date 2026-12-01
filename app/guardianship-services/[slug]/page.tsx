@@ -92,40 +92,42 @@ export default async function GuardianshipSubPage({
               />
 
               {/* Bottom Consultation Callout Box */}
-              <div className="mt-12 p-6 sm:p-8 bg-[#FAF7F2] border border-amber-200/90 rounded-none shadow-2xs" data-animate="fade-up" data-delay="200">
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="w-5 h-[2px] bg-[#ECAB3C]" data-animate="line-expand" style={{ "--line-width": "1.25rem" } as React.CSSProperties} />
-                  <span className="text-xs font-bold tracking-widest text-[#091D46] uppercase font-sans">
-                    {page.ctaBadge || "PROTECT YOUR FAMILY TODAY"}
-                  </span>
+              {!page.hideDefaultCallout && (
+                <div className="mt-12 p-6 sm:p-8 bg-[#FAF7F2] border border-amber-200/90 rounded-none shadow-2xs" data-animate="fade-up" data-delay="200">
+                  <div className="flex items-center gap-2 mb-3">
+                    <span className="w-5 h-[2px] bg-[#ECAB3C]" data-animate="line-expand" style={{ "--line-width": "1.25rem" } as React.CSSProperties} />
+                    <span className="text-xs font-bold tracking-widest text-[#091D46] uppercase font-sans">
+                      {page.ctaBadge || "PROTECT YOUR FAMILY TODAY"}
+                    </span>
+                  </div>
+
+                  <h3 className="font-serif text-[20px] sm:text-[24px] text-[#091D46] font-normal leading-snug mb-3">
+                    {page.ctaTitle || "Consult with an Experienced Florida Guardianship Attorney"}
+                  </h3>
+
+                  <p className="text-sm sm:text-[15px] text-[#4a5568] leading-relaxed mb-6 font-sans">
+                    {page.ctaDescription || "Whether you are seeking legal authority to protect an elderly parent or need assistance with annual guardianship filings, attorney Cynthia I. Waisman provides skilled, empathetic legal representation in Tampa and Clearwater."}
+                  </p>
+
+                  <div className="flex flex-wrap items-center gap-4 pt-1 font-sans">
+                    <button
+                      type="button"
+                      data-open-consultation
+                      className="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer"
+                    >
+                      <span>{page.ctaButtonText || "Schedule a Consultation"}</span>
+                      <span>→</span>
+                    </button>
+
+                    <a
+                      href={`tel:${(page.ctaPhoneNumber || "+18132796180").replace(/[^\d+]/g, "")}`}
+                      className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
+                    >
+                      <span>📞 {page.ctaPhoneText || "Call: +1 (813) 279-6180"}</span>
+                    </a>
+                  </div>
                 </div>
-
-                <h3 className="font-serif text-[20px] sm:text-[24px] text-[#091D46] font-normal leading-snug mb-3">
-                  {page.ctaTitle || "Consult with an Experienced Florida Guardianship Attorney"}
-                </h3>
-
-                <p className="text-sm sm:text-[15px] text-[#4a5568] leading-relaxed mb-6 font-sans">
-                  {page.ctaDescription || "Whether you are seeking legal authority to protect an elderly parent or need assistance with annual guardianship filings, attorney Cynthia I. Waisman provides skilled, empathetic legal representation in Tampa and Clearwater."}
-                </p>
-
-                <div className="flex flex-wrap items-center gap-4 pt-1 font-sans">
-                  <button
-                    type="button"
-                    data-open-consultation
-                    className="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer"
-                  >
-                    <span>{page.ctaButtonText || "Schedule a Consultation"}</span>
-                    <span>→</span>
-                  </button>
-
-                  <a
-                    href={`tel:${(page.ctaPhoneNumber || "+18132796180").replace(/[^\d+]/g, "")}`}
-                    className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
-                  >
-                    <span>📞 {page.ctaPhoneText || "Call: +1 (813) 279-6180"}</span>
-                  </a>
-                </div>
-              </div>
+              )}
             </article>
 
             {/* Right Column: Practice Areas Sidebar */}

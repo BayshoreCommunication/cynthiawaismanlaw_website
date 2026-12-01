@@ -14,6 +14,7 @@ export interface GuardianshipPage {
   ctaButtonText?: string;
   ctaPhoneText?: string;
   ctaPhoneNumber?: string;
+  hideDefaultCallout?: boolean;
 }
 
 export const guardianshipPages: GuardianshipPage[] = [
@@ -27,13 +28,7 @@ export const guardianshipPages: GuardianshipPage[] = [
     breadcrumbLabel: "Guardianship for Adults (Elderly)",
     sidebarLabel: "Guardianship for Adults (Elderly)",
     absoluteTitle: true,
-    ctaBadge: "PROTECT YOUR FAMILY TODAY",
-    ctaTitle: "Speak With a Florida Adult Guardianship Attorney",
-    ctaDescription:
-      "From establishing a guardianship for an elderly parent to fulfilling the year-end guardianship report, Attorney Cynthia I. Waisman provides legal guidance to families in the Tampa, Clearwater & Wesley Chapel area of Florida.",
-    ctaButtonText: "Schedule a Consultation",
-    ctaPhoneText: "Call: +1 (813) 279-6180",
-    ctaPhoneNumber: "+18132796180",
+    hideDefaultCallout: true,
     content: `
       <p>Watching a parent or other family member reach a stage in life where dementia, Alzheimer&apos;s disease, a stroke or other injury prevents them from caring for themselves is often a very difficult thing to witness. You may find changes in the senior&apos;s decision making, how they are able to track their expenses or their inability to meet physical or healthcare needs.</p>
       
@@ -43,18 +38,18 @@ export const guardianshipPages: GuardianshipPage[] = [
       <p>Florida law guarantees the right of all adults to participate in personal and financial choices. A person can be appointed a guardian only if there is clear and convincing evidence of mental incapacity and if no less restrictive alternatives are available (such as a <a href="/estate-planning-services/funding-administration-your-revocable-trust">revocable trust</a> or durable <a href="/estate-planning-services/powers-of-attorney">power of attorney</a>).</p>
       <p>Families commonly seek adult guardianship in situations that involve:</p>
       <ol class="list-decimal pl-5 sm:pl-6 space-y-3 my-4">
-        <li><strong class="text-[#091D46]">Cognitive decline:</strong> Adult who are suffering from dementia, Alzheimer&apos;s, memory loss or traumatic brain injuries, which prevent them from taking care of themselves or life functions.</li>
-        <li><strong class="text-[#091D46]">Financial harm:</strong> An aged person can be susceptible to financial theft, undue influence or coercion from others. Others may have difficulty in preserving their cash, real <a href="/probate-administration/estate-settlement">estate settlement</a> and day-to-day expenditures.</li>
-        <li><strong class="text-[#091D46]">Continuous medical &amp; personal care:</strong> The adult who does not accept medication, who wanders or who cannot give consent for necessary medical treatment may be at risk of harm.</li>
-        <li><strong class="text-[#091D46]">Family disagreement:</strong> When there are arguments among siblings as to where the elder parent should live, how they should be taken care of or who should manage their finances, a guardian can be appointed by the court for the legal authority.</li>
+        <li>Cognitive decline: Adult who are suffering from dementia, Alzheimer&apos;s, memory loss or traumatic brain injuries, which prevent them from taking care of themselves or life functions.</li>
+        <li>Financial harm: An aged person can be susceptible to financial theft, undue influence or coercion from others. Others may have difficulty in preserving their cash, real <a href="/probate-administration/estate-settlement">estate settlement</a> and day-to-day expenditures.</li>
+        <li>Continuous medical &amp; personal care: The adult who does not accept medication, who wanders or who cannot give consent for necessary medical treatment may be at risk of harm.</li>
+        <li>Family disagreement: When there are arguments among siblings as to where the elder parent should live, how they should be taken care of or who should manage their finances, a guardian can be appointed by the court for the legal authority.</li>
       </ol>
 
       <h2>How Florida&apos;s Adult Guardianship System Works?</h2>
       <p>The process for the legal proceeding of a guardianship of an adult is regulated by chapter 744 of the Florida Statutes. A hearing must meet a series of criteria when considering the incapacity of the individual.</p>
       <ol class="list-decimal pl-5 sm:pl-6 space-y-3 my-4">
-        <li><strong class="text-[#091D46]">Incapacity petition:</strong> A family member or other interested person petitions the court. The court appoints an independent Examining Committee (usually three professionals) who examine the person. Each Committee member makes a report of his or her findings.</li>
-        <li><strong class="text-[#091D46]">Appointment of independent counsel:</strong> The Court appoints an attorney to represent the alleged incapacitated individual. The attorney is responsible for protecting the legal rights of the alleged incapacitated individual and ensuring that the court hears the person&apos;s point of view.</li>
-        <li><strong class="text-[#091D46]">Court hearing:</strong> The court considers the report(s) and other evidence and, if clear and convincing evidence is found that the individual is incapacitated, the court will declare what legal rights they are unable to exercise and appoint a suitable guardian.</li>
+        <li>Incapacity petition: A family member or other interested person petitions the court. The court appoints an independent Examining Committee (usually three professionals) who examine the person. Each Committee member makes a report of his or her findings.</li>
+        <li>Appointment of independent counsel: The Court appoints an attorney to represent the alleged incapacitated individual. The attorney is responsible for protecting the legal rights of the alleged incapacitated individual and ensuring that the court hears the person&apos;s point of view.</li>
+        <li>Court hearing: The court considers the report(s) and other evidence and, if clear and convincing evidence is found that the individual is incapacitated, the court will declare what legal rights they are unable to exercise and appoint a suitable guardian.</li>
       </ol>
 
       <h2>Adult Guardianship Representation all over Tampa</h2>
@@ -62,6 +57,11 @@ export const guardianshipPages: GuardianshipPage[] = [
 
       <h2>Speak With a Florida Adult Guardianship Attorney</h2>
       <p>From establishing a guardianship for an elderly parent to fulfilling the year-end guardianship report, Attorney Cynthia I. Waisman provides legal guidance to families in the Tampa, Clearwater &amp; Wesley Chapel area of Florida.</p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+        <button type="button" data-open-consultation class="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer">Schedule a Consultation</button>
+        <a href="tel:+18132796180" class="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2" style="text-decoration: none; color: #091D46;">Call: +1 (813) 279 6180</a>
+      </div>
     `,
   },
   {
