@@ -161,13 +161,7 @@ export const guardianshipPages: GuardianshipPage[] = [
     breadcrumbLabel: "Limited Guardianship",
     sidebarLabel: "Limited Guardianship",
     absoluteTitle: true,
-    ctaBadge: "PRESERVE RIGHTS & DIGNITY",
-    ctaTitle: "Contact a Florida Guardianship Attorney with Experience",
-    ctaDescription:
-      "If you believe you need legal authority to help an aging parent or need assistance with annual guardianship reports and filings, attorney Cynthia I. Waisman provides legal representation in Tampa, Clearwater and Wesley Chapel.",
-    ctaButtonText: "Schedule a Consultation",
-    ctaPhoneText: "Call: +1 (813) 279-6180",
-    ctaPhoneNumber: "+18132796180",
+    hideDefaultCallout: true,
     content: `
       <p>In Florida, the hierarchy of the least restrictive alternative which meets an individual&apos;s needs is a focus of guardianship law. Limited guardianships give guardians the authority to make certain decisions for an adult who cannot make some decisions, but leaves other decisions to be made by the adult. The court specifies each decision delegated to the guardian in its order, keeping decision-making authority in the hands of the adult.</p>
 
@@ -180,12 +174,12 @@ export const guardianshipPages: GuardianshipPage[] = [
       <div class="space-y-4 my-5">
         <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5 py-1">
           <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
-            <strong class="text-[#091D46]">(a) Rights the court may delegate to a guardian:</strong> Rights to contract, to sue, to apply for government benefits, to manage and control your estate and affairs, make residential decisions, make health care decisions and make social decisions; and
+            (a) Rights the court may delegate to a guardian: Rights to contract, to sue, to apply for government benefits, to manage and control your estate and affairs, make residential decisions, make health care decisions and make social decisions; and
           </p>
         </div>
         <div class="border-l-3 border-[#ECAB3C] pl-4 sm:pl-5 py-1">
           <p class="text-sm sm:text-base md:text-[16px] text-[#4a5568] leading-relaxed">
-            <strong class="text-[#091D46]">(b) Rights the court can remove but cannot delegate:</strong> Right to marry, to vote, to apply for government benefits yourself, to hold a driver&apos;s license, to travel, to work and if the court removes your right to contract you will need a court order to get married.
+            (b) Rights the court can remove but cannot delegate: Right to marry, to vote, to apply for government benefits yourself, to hold a driver&apos;s license, to travel, to work and if the court removes your right to contract you will need a court order to get married.
           </p>
         </div>
       </div>
@@ -201,6 +195,11 @@ export const guardianshipPages: GuardianshipPage[] = [
 
       <h2>Contact a Florida Guardianship Attorney with Experience</h2>
       <p>If you believe you need legal authority to do something to help an aging parent or you need assistance with annual guardianship reports and filings, attorney Cynthia I. Waisman provides legal representation in Tampa, Clearwater and Wesley Chapel.</p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+        <button type="button" data-open-consultation class="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer">Schedule a Consultation</button>
+        <a href="tel:+18132796180" class="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2" style="text-decoration: none; color: #091D46;">Call: +1 (813) 279-6180</a>
+      </div>
     `,
   },
   {
