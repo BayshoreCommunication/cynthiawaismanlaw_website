@@ -133,40 +133,21 @@ export default function SuccessionPlanningContent() {
               in Tampa or Clearwater to discuss succession planning and estate planning for your business.
             </p>
 
-            {/* Bottom Callout Box */}
-            <div className="mt-10 p-6 sm:p-8 bg-[#FAF7F2] border border-amber-200/90 rounded-none shadow-2xs">
-              <div className="flex items-center gap-2 mb-3">
-                <span className="w-5 h-[2px] bg-[#ECAB3C]" />
-                <span className="text-xs font-bold tracking-widest text-[#091D46] uppercase font-sans">
-                  PROTECT YOUR BUSINESS FUTURE
-                </span>
-              </div>
+            <div className="mt-8 flex flex-wrap items-center gap-4 pt-1 font-sans">
+              <button
+                type="button"
+                data-open-consultation
+                className="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer"
+              >
+                Schedule a Consultation
+              </button>
 
-              <h3 className="font-serif text-[20px] sm:text-[24px] text-[#091D46] font-normal leading-snug mb-3">
-                Speak With Cynthia I. Waisman, P.A.
-              </h3>
-
-              <p className="text-sm sm:text-[15px] text-[#4a5568] leading-relaxed mb-6 font-sans">
-                Do not leave the future of your company or your family’s financial security to chance. Schedule a consultation with attorney Cynthia I. Waisman in Tampa or Clearwater today.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1 font-sans">
-                <button
-                  type="button"
-                  data-open-consultation
-                  className="bg-[#ECAB3C] hover:bg-[#dca034] text-[#091D46] font-bold text-xs sm:text-[13px] tracking-wider uppercase px-7 py-3.5 rounded-md inline-flex items-center gap-2 shadow-xs transition-all duration-300 cursor-pointer"
-                >
-                  <span>Schedule a Consultation</span>
-                  <span>→</span>
-                </button>
-
-                <a
-                  href="tel:+18132796180"
-                  className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
-                >
-                  <span>📞 Phone: +1 (813) 279 6180</span>
-                </a>
-              </div>
+              <a
+                href="tel:+18132796180"
+                className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-[#091D46] hover:text-[#ECAB3C] transition-colors py-2"
+              >
+                Phone: +1 (813) 279 6180
+              </a>
             </div>
           </article>
 
