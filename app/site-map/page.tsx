@@ -51,6 +51,7 @@ const siteMapData: SiteMapGroup[] = [
       { label: "Business Succession Planning", href: "/estate-planning-services/succession-planning", desc: "Safeguarding Florida companies, buy-sell agreements, and ownership transitions" },
       { label: "Review & Update of Existing Plans", href: "/estate-planning-services/estate-plan-review", desc: "Auditing existing documents, life milestone updates, and out-of-state wills" },
       { label: "Estate Planning FAQ", href: "/estate-planning-services/estate-planning-faq", desc: "Answers to common questions regarding Florida estate planning" },
+      { label: "How to Choose an Estate Planning Attorney in Tampa", href: "/blog/how-to-choose-an-estate-planning-attorney-in-tampa", desc: "6 key checks for choosing an estate planning lawyer in Tampa, Florida" },
     ],
   },
   {

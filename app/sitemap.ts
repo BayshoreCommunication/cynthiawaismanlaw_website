@@ -105,7 +105,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
   const blog = getAllPosts().map((post) =>
     // lastModified = last edit; falls back to the original publish date.
-    page(`/blog/${post.slug}`, 0.6, "yearly", (post.modified || post.isoDate).slice(0, 10))
+    page(
+      `/blog/${post.slug}`,
+      post.isStatic ? 0.8 : 0.6,
+      post.isStatic ? "monthly" : "yearly",
+      (post.modified || post.isoDate).slice(0, 10)
+    )
   );
 
   return [

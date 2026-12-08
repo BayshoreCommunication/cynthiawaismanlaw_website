@@ -6,6 +6,11 @@ import { cacheLife, cacheTag } from "next/cache";
 import postsData from "@/data/blog/posts.json";
 import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { POSTS_PER_PAGE, categorySlug, postInCategory } from "@/lib/blogUrls";
+import {
+  staticBlogPosts,
+  type StaticBlogFaq,
+  type StaticBlogImageMeta,
+} from "@/lib/staticBlogMeta";
 
 export {
   POSTS_PER_PAGE,
@@ -28,11 +33,19 @@ interface StoredPost {
   excerpt: string;
   content: string; // cleaned HTML
   featuredImage?: string;
+  featuredImageMeta?: StaticBlogImageMeta;
+  metaTitle?: string;
+  metaDescription?: string;
+  canonicalUrl?: string;
+  faqs?: StaticBlogFaq[];
+  isStatic?: boolean;
 }
 
 export interface BlogPost extends StoredPost {
   isoDate: string;
-  date: string; // display date, e.g. "Sep 23, 2026"
+  date: string; // display date, e.g. "Dec 8, 2026"
+  publishedDateLong: string; // American format, e.g. "December 8, 2026"
+  updatedDateLong?: string; // American format, e.g. "December 8, 2026"
 }
 
 /** Everything the list page needs, without the heavy article HTML. */
@@ -52,16 +65,38 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
   timeZone: "UTC",
 });
 
+const americanLongDateFormatter = new Intl.DateTimeFormat("en-US", {
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+  timeZone: "UTC",
+});
+
+function formatUtcDate(iso: string, formatter: Intl.DateTimeFormat): string {
+  const normalized = iso.endsWith("Z") ? iso : `${iso}Z`;
+  return formatter.format(new Date(normalized));
+}
+
 function toBlogPost(p: StoredPost): BlogPost {
   return {
     ...p,
     isoDate: p.date,
     // Stored dates have no timezone; read them as UTC so the day never shifts.
-    date: dateFormatter.format(new Date(`${p.date}Z`)),
+    date: formatUtcDate(p.date, dateFormatter),
+    publishedDateLong: formatUtcDate(p.date, americanLongDateFormatter),
+    updatedDateLong: p.modified
+      ? formatUtcDate(p.modified, americanLongDateFormatter)
+      : undefined,
   };
 }
 
-const allPosts: BlogPost[] = (postsData as StoredPost[])
+const storedStaticPosts: StoredPost[] = staticBlogPosts.map((p) => ({
+  ...p,
+  content: "",
+  isStatic: true,
+}));
+
+const allPosts: BlogPost[] = [...storedStaticPosts, ...(postsData as StoredPost[])]
   .map(toBlogPost)
   .sort((a, b) => b.isoDate.localeCompare(a.isoDate));
 

@@ -4,6 +4,9 @@
  */
 import postsData from "@/data/blog/posts.json";
 import categoriesData from "@/data/blog/categories.json";
+import { staticBlogPosts } from "@/lib/staticBlogMeta";
+
+const allListingPosts = [...staticBlogPosts, ...postsData];
 
 export const POSTS_PER_PAGE = 10;
 
@@ -47,11 +50,12 @@ export function postInCategory(
 
 // Number of listing pages per category slug ("" = all posts).
 const pageCounts = new Map<string, number>([
-  ["", Math.ceil(postsData.length / POSTS_PER_PAGE)],
+  ["", Math.ceil(allListingPosts.length / POSTS_PER_PAGE)],
   ...categoriesData.map((c): [string, number] => [
     c.slug,
     Math.ceil(
-      postsData.filter((p) => postInCategory(p, c.name)).length / POSTS_PER_PAGE
+      allListingPosts.filter((p) => postInCategory(p, c.name)).length /
+        POSTS_PER_PAGE
     ),
   ]),
 ]);

@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import BlogSidebar, {
   SidebarCategoryItem,
@@ -148,13 +149,33 @@ export default function BlogListContent({
                       key={post.id}
                       className="py-10 sm:py-12 first:pt-0 last:pb-0"
                     >
+                      {/* Featured Image (when available) */}
+                      {post.featuredImage && (
+                        <Link
+                          href={`/blog/${post.slug}`}
+                          className="block mb-5 overflow-hidden rounded-xl border border-gray-200/80 shadow-2xs group/img"
+                        >
+                          <Image
+                            src={post.featuredImage}
+                            alt={post.featuredImageMeta?.alt ?? post.title}
+                            title={post.featuredImageMeta?.title ?? post.title}
+                            width={post.featuredImageMeta?.width ?? 1000}
+                            height={post.featuredImageMeta?.height ?? 510}
+                            sizes="(max-width: 1024px) 100vw, 840px"
+                            className="w-full h-auto object-cover transition-transform duration-500 group-hover/img:scale-[1.02]"
+                          />
+                        </Link>
+                      )}
+
                       {/* Category & Date Line */}
-                      <div className="flex items-center gap-3 text-xs text-gray-500 font-sans mb-3">
+                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-500 font-sans mb-3">
                         <span className="inline-block bg-[#FAF7F2] text-[#091D46] border border-amber-200/70 font-semibold px-2.5 py-0.5 rounded-sm uppercase tracking-wider text-[11px]">
                           {post.category}
                         </span>
                         <span>•</span>
-                        <span>{post.date}</span>
+                        <time dateTime={post.isoDate.slice(0, 10)}>
+                          {post.publishedDateLong}
+                        </time>
                         <span>•</span>
                         <span>By {post.author}</span>
                       </div>

@@ -57,8 +57,8 @@ function blogRedirects(taken: Set<string>): Redirect[] {
 
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: process.env.NODE_ENV === "production",
-  partialPrefetching: process.env.NODE_ENV === "production",
+  cacheComponents: true,
+  partialPrefetching: true,
   experimental: {
     turbopackFileSystemCacheForDev: false,
   },
